@@ -68,8 +68,7 @@ export default function ContactPage() {
                   lineHeight: 1.5,
                 }}
               >
-                Have a product idea, partnership opportunity, or question about
-                an Ahrok product? Reach out.
+                Need custom software, workflow automation, a product demonstration or support? Tell us your goals, current process and constraints.
               </Text>
             </Stack>
           </div>
@@ -82,7 +81,7 @@ export default function ContactPage() {
             <div
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1.6fr)',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))',
                 gap: 32,
                 alignItems: 'start',
               }}

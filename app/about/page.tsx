@@ -73,8 +73,7 @@ export default function AboutPage() {
                 }}
               >
                 Ahrok LLC is an independent software company focused on
-                practical technology for real-world businesses. We build
-                products around clarity, useful workflows, and operational
+                practical technology for real-world businesses. We develop proprietary products and custom digital solutions for businesses and educational organizations. We build around clarity, useful workflows, and operational
                 discipline&mdash;not unnecessary complexity.
               </Text>
               <Text size="medium" style={{ color: 'var(--fgColor-muted)' }}>

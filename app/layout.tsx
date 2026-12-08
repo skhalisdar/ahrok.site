@@ -6,10 +6,14 @@ import { SiteFooter } from '@/components/site-footer'
 import { ChromeGate } from '@/components/chrome-gate'
 
 export const metadata: Metadata = {
-  title: 'Ahrok LLC | Practical Software for Real-World Businesses',
+  title: 'Ahrok LLC | Software, Automation & Business Solutions',
   description:
-    'Ahrok LLC is an independent product studio building practical software for construction operations, inventory, local services, and business workflows.',
+    'New York-based technology company building practical web and mobile software, workflow automation and business solutions for businesses and education.',
+  metadataBase: new URL('https://ahrok.site'),
+  openGraph: { title: 'Ahrok LLC | Software, Automation & Business Solutions', description: 'Simplify operations. Build smarter. Move forward.', url: 'https://ahrok.site', siteName: 'Ahrok LLC', type: 'website' },
+  twitter: { card: 'summary', title: 'Ahrok LLC | Software & Business Solutions', description: 'Practical technology for real-world work.' },
   keywords: [
+    'workflow automation', 'custom software development', 'after-school management software',
     'product studio',
     'construction operations software',
     'inventory management',

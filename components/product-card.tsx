@@ -6,6 +6,7 @@ import { ProductPreview } from '@/components/product-preview'
 import { LinkButton } from '@/components/link-button'
 
 const statusVariant: Record<Product['status'], LabelColorOptions> = {
+  'Available for Inquiry': 'accent',
   'In Development': 'accent',
   'Pre-Release': 'success',
   'In Discovery': 'attention',
@@ -81,7 +82,7 @@ export function ProductCard({ product }: { product: Product }) {
         }}
       >
         <Stack direction="vertical" gap="normal">
-          <Stack direction="horizontal" justify="space-between" align="center">
+          <Stack direction="horizontal" justify="space-between" align="center" wrap="wrap">
             <Label variant="secondary">{product.category}</Label>
             <Label variant={statusVariant[product.status]}>
               {product.status}

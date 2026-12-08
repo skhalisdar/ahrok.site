@@ -4,9 +4,9 @@ import { Container } from '@/components/container'
 import { ProductsGrid } from '@/components/products-grid'
 
 export const metadata: Metadata = {
-  title: 'Products in Development | Ahrok LLC',
+  title: 'Our Products | Ahrok LLC',
   description:
-    'Ahrok is building a focused portfolio of practical software products for construction operations, inventory, notary workflows, and local services.',
+    'Explore Ahrok software for education, construction, inventory and everyday productivity.',
 }
 
 export default function ProductsPage() {
@@ -43,7 +43,7 @@ export default function ProductsPage() {
                   fontWeight: 600,
                 }}
               >
-                Products in Development
+                Our Products
               </Heading>
               <Text
                 size="large"
@@ -53,9 +53,7 @@ export default function ProductsPage() {
                   lineHeight: 1.5,
                 }}
               >
-                Ahrok is building a focused portfolio of practical software
-                products. Some are actively being developed, while others are
-                in research and product-discovery stages.
+                Explore focused tools for education, field operations, inventory and everyday productivity. Availability varies by product; try a demo or contact us to learn more.
               </Text>
             </Stack>
           </div>

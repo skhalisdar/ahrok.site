@@ -1,4 +1,5 @@
 export type ProductStatus =
+  | 'Available for Inquiry'
   | 'In Development'
   | 'Pre-Release'
   | 'In Discovery'
@@ -31,6 +32,9 @@ export interface Product {
 }
 
 export const products: Product[] = [
+  { slug: 'kite', name: 'Kite', category: 'Education Operations', description: 'After-school attendance, staff coordination, scheduling and daily administration.', status: 'Available for Inquiry', ctaLabel: 'Explore Kite', ctaHref: '/kite' },
+  { slug: 'taplog', name: 'TapLog', category: 'Recordkeeping', description: 'Simple mobile recordkeeping with device-local storage and CSV sharing.', status: 'Pre-Release', ctaLabel: 'Ask about availability', ctaHref: '/contact' },
+  { slug: 'adab-clock', name: 'Adab Clock', category: 'Everyday Utilities', description: 'A focused clock experience with a clean, uncluttered display.', status: 'In Development', ctaLabel: 'Ask about availability', ctaHref: '/contact' },
   {
     slug: "zeroanx",
     name: "ZeroAnx",
@@ -88,52 +92,5 @@ export const products: Product[] = [
       'A future operations tool for pickup-and-delivery service businesses, workflow visibility, and customer coordination.',
     status: 'In Discovery',
   },
-  {
-    slug: 'upcoming-05',
-    name: 'Upcoming Product 05',
-    category: 'Roadmap',
-    description:
-      'A future Ahrok product currently being evaluated and developed.',
-    status: 'Product Pipeline',
-  },
-  {
-    slug: 'upcoming-06',
-    name: 'Upcoming Product 06',
-    category: 'Roadmap',
-    description:
-      'A future Ahrok product currently being evaluated and developed.',
-    status: 'Product Pipeline',
-  },
-  {
-    slug: 'upcoming-07',
-    name: 'Upcoming Product 07',
-    category: 'Roadmap',
-    description:
-      'A future Ahrok product currently being evaluated and developed.',
-    status: 'Product Pipeline',
-  },
-  {
-    slug: 'upcoming-08',
-    name: 'Upcoming Product 08',
-    category: 'Roadmap',
-    description:
-      'A future Ahrok product currently being evaluated and developed.',
-    status: 'Product Pipeline',
-  },
-  {
-    slug: 'upcoming-09',
-    name: 'Upcoming Product 09',
-    category: 'Roadmap',
-    description:
-      'A future Ahrok product currently being evaluated and developed.',
-    status: 'Product Pipeline',
-  },
-  {
-    slug: 'upcoming-10',
-    name: 'Upcoming Product 10',
-    category: 'Roadmap',
-    description:
-      'A future Ahrok product currently being evaluated and developed.',
-    status: 'Product Pipeline',
-  },
+
 ]

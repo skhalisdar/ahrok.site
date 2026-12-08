@@ -6,6 +6,7 @@ const columns = [
     title: 'Explore',
     links: [
       { href: '/products', label: 'Products' },
+      { href: '/solutions', label: 'Solutions' },
       { href: '/roadmap', label: 'Roadmap' },
     ],
   },
@@ -54,7 +55,7 @@ export function SiteFooter() {
               <span style={{ fontWeight: 600 }}>Ahrok LLC</span>
             </Stack>
             <Text size="small" style={{ color: 'var(--fgColor-muted)' }}>
-              Practical software for businesses that keep work moving.
+              Practical software, automation and business solutions.
             </Text>
             <Link
               href="mailto:hello@ahrok.site"
@@ -105,7 +106,7 @@ export function SiteFooter() {
           }}
         >
           <Text size="small" style={{ color: 'var(--fgColor-muted)' }}>
-            © 2026 Ahrok LLC
+            © {new Date().getFullYear()} Ahrok LLC. All rights reserved.
           </Text>
         </div>
       </div>
